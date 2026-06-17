@@ -1,0 +1,27 @@
+name: gomoku_gemini
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+# 📍 主要是修改下面這個區塊
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # ✨ 捨棄容易有版本歷史包袱的舊版，直接鎖定到最新穩定版本
+  google_generative_ai: ^0.4.5
+
+
+  # 如果你原本有使用其他套件（例如 cupertino_icons），就依序留在下方即可
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
